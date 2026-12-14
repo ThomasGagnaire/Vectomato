@@ -34,14 +34,9 @@ Sections noires et élévations
 * Classement par type et par typologie.
 * Organisation automatique sur des plans de travail dédiés.
 
-Installation
-
-1. Télécharger le fichier Vectomato.jsx.
-2. Installer le script dans le dossier Scripts d’Adobe Illustrator.
-3. Relancer Illustrator.
-4. Accéder au script depuis Fichier > Scripts > Vectomato.
-
-Il est également possible de lancer le script ponctuellement via Fichier > Scripts > Autre script….
+Téléchargement :
+Pour télécharger le script pour Illustrator : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx
+Pour télécharger le guide : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf
 
 Documentation
 
