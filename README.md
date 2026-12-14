@@ -35,8 +35,9 @@ Sections noires et élévations
 * Organisation automatique sur des plans de travail dédiés.
 
 Téléchargement :
-Pour télécharger le script pour Illustrator : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx
-Pour télécharger le guide : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf
+
+- Pour télécharger le script pour Illustrator : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx
+- Pour télécharger le guide : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf
 
 Documentation
 
