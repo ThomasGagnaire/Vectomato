@@ -1,5 +1,5 @@
 Vectomato
-
+ (English version below)
 Un outil Adobe Illustrator pour le dessin du mobilier céramique archéologique.
 
 Vectomato est un script gratuit développé en JavaScript (ExtendScript .jsx) pour Adobe Illustrator. Il automatise la réalisation des dessins DAO de tessons céramiques et la création de planches de sections et d’élévations.
@@ -32,9 +32,8 @@ Sections noires et élévations :
 
 Téléchargement :
 
-- Pour télécharger le script pour Illustrator : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx
-- Pour télécharger le guide : https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf
-
+- Pour télécharger le script pour Illustrator : [Vectomato-Illustrator.jsx](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx)
+- Pour télécharger le guide : [Vectomato_guide.pdf](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf)
 Documentation :
 
 Le guide complet est disponible dans le fichier Vectomato_guide.pdf.
@@ -57,3 +56,62 @@ Thomas Gagnaire
 Licence :
 
 Voir le fichier LICENSE pour les conditions de réutilisation et de distribution.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Vectomato
+
+An Adobe Illustrator tool for archaeological ceramic drawing.
+
+Vectomato is a free script developed in JavaScript (ExtendScript .jsx) for Adobe Illustrator. It automates the production of CAD drawings of ceramic sherds and the creation of section and elevation plates.
+
+Developed by Thomas Gagnaire — 2026.
+
+From an open path representing a ceramic sherd, Vectomato automatically generates:
+
+- The symmetrical profile and exact diameter.
+- The axis and drawing lines.
+- The internal and external surface treatment areas.
+- The interruption rectangle for uncertain diameters.
+- Surface finish symbols.
+- The sherd identification label.
+
+The drawing is automatically scaled to the desired size, with standardized line weights.
+
+Layer management
+
+- Automatic sorting by archaeological feature and context (US).
+- Creation of the required layers and sublayers.
+- Grouping of drawing elements by sherd.
+
+Solid sections and elevations
+
+- Automatic generation of solid sections.
+- Creation of elevation views.
+- Sorting by type and typology.
+- Automatic arrangement on dedicated artboards.
+
+Download
+
+- To download the Illustrator script: [Vectomato-Illustrator.jsx](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx)
+- To download the user guide: [Vectomato_guide.pdf](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf)
+
+Documentation
+
+The complete user guide is available in the Vectomato_guide.pdf file.
+
+It covers installation, settings, usage examples, drawing conventions, and common error messages.
+
+Compatibility
+
+Script designed for Adobe Illustrator using ExtendScript (.jsx).
+
+A port of the script to Affinity is currently in development...
+
+Author
+
+Thomas Gagnaire
+
+© 2026 — Vectomato
+
+License
+
+See the LICENSE file for terms and conditions regarding reuse and distribution.
