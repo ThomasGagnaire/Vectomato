@@ -34,6 +34,7 @@ Téléchargement :
 
 - Pour télécharger le script pour Illustrator : [Vectomato-Illustrator.jsx](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx)
 - Pour télécharger le guide : [Vectomato_guide.pdf](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf)
+
 Documentation :
 
 Le guide complet est disponible dans le fichier Vectomato_guide.pdf.
