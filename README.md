@@ -1,5 +1,7 @@
 Vectomato
+
  (English version below)
+ 
 Un outil Adobe Illustrator pour le dessin du mobilier céramique archéologique.
 
 Vectomato est un script gratuit développé en JavaScript (ExtendScript .jsx) pour Adobe Illustrator. Il automatise la réalisation des dessins DAO de tessons céramiques et la création de planches de sections et d’élévations.
