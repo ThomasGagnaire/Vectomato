@@ -57,7 +57,9 @@ Thomas Gagnaire
 Licence :
 
 Voir le fichier LICENSE pour les conditions de réutilisation et de distribution.
+
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Vectomato
 
 An Adobe Illustrator tool for archaeological ceramic drawing.
