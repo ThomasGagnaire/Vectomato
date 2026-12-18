@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">🇬🇧 Read in English</a> ·
+  <a href="README.en.md">🇬🇧 Read in English</a> ·
   <a href="Vectomato_guide.pdf">📘 Guide complet (PDF, FR + EN)</a> ·
   <a href="https://github.com/ThomasGagnaire/Vectomato/issues">🐞 Signaler un problème</a>
 </p>
