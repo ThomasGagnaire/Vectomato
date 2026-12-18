@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="README.fr.md">🇫🇷 Lire en français</a> ·
+  <a href="README.md">🇫🇷 Lire en français</a> ·
   <a href="Vectomato_guide.pdf">📘 Full guide (PDF, FR + EN)</a> ·
   <a href="https://github.com/ThomasGagnaire/Vectomato/issues">🐞 Report a problem</a>
 </p>
@@ -168,16 +168,6 @@ Vectomato is **young (beta)** and grows with the way archaeologists really draw.
 2. what you selected and the options you ticked;
 3. the exact text of the message, and in Affinity the line *“Details for the bug report”*;
 4. if possible, the sherd (a `.ai`, `.afdesign` or `.svg` file).
-
-## Files
-
-| File | Purpose |
-|---|---|
-| `Vectomato.jsx` | the Illustrator script |
-| `Vectomato_Affinity.js` | the Affinity script |
-| `Vectomato_guide.pdf` | the full bilingual guide, with step-by-step examples |
-| `examples/` | five sample sherds to try the tool |
-| `assets/` | the logo (PNG, 1024 / 512 / 256 / 128 px, and a white version) |
 
 ## Author
 
