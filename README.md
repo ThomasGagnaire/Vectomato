@@ -169,16 +169,6 @@ Vectomato est **jeune (bêta)** et évolue avec la manière dont les archéologu
 3. le texte exact du message et, sous Affinity, la ligne *« Détails pour le signalement »* ;
 4. si possible, le tesson (un fichier `.ai`, `.afdesign` ou `.svg`).
 
-## Fichiers
-
-| Fichier | Rôle |
-|---|---|
-| `Vectomato.jsx` | le script Illustrator |
-| `Vectomato_Affinity.js` | le script Affinity |
-| `Vectomato_guide.pdf` | le guide complet bilingue, avec des exemples pas à pas |
-| `examples/` | cinq tessons d'exemple pour essayer l'outil |
-| `assets/` | le logo (PNG, 1024 / 512 / 256 / 128 px, et une version blanche) |
-
 ## Auteur
 
 © **Thomas Gagnaire**, 2026. La version la plus récente est toujours ici : <https://github.com/ThomasGagnaire/Vectomato>.
