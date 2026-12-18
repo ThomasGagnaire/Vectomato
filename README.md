@@ -35,6 +35,7 @@ Sections noires et élévations :
 Téléchargement :
 
 - Pour télécharger le script pour Illustrator : [Vectomato-Illustrator.jsx](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx)
+- Pour télécharger le script pour Affinity : [Vectomato-Affinity.js](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Affinity.js)
 - Pour télécharger le guide : [Vectomato_guide.pdf](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf)
 
 Documentation :
@@ -48,7 +49,7 @@ Compatibilité :
 
 Script destiné à Adobe Illustrator utilisant ExtendScript (.jsx).
 
-Une conversion du script sur Affinity est en cours...
+Une version pour Affinity est aussi disponible : activer les scripts sur le logiciel (paramètres) puis dans fenetre — éditer un script — et coller la totalité du script (ouvrir avec le bloc note).
 
 Auteur :
 
@@ -97,6 +98,7 @@ Solid sections and elevations
 Download
 
 - To download the Illustrator script: [Vectomato-Illustrator.jsx](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx)
+- To download the Affinity script: [Vectomato-Affinity.js](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Affinity.js)
 - To download the user guide: [Vectomato_guide.pdf](https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_guide.pdf)
 
 Documentation
@@ -109,7 +111,7 @@ Compatibility
 
 Script designed for Adobe Illustrator using ExtendScript (.jsx).
 
-A port of the script to Affinity is currently in development...
+Script designed for Affinity.
 
 Author
 
