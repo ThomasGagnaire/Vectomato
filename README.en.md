@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx"><img alt="Download for Illustrator" src="https://img.shields.io/badge/Download-Adobe%20Illustrator%20(.jsx)-FF9A00?logo=adobeillustrator&logoColor=white"></a>
-  <a href="https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_Affinity.js"><img alt="Download for Affinity" src="https://img.shields.io/badge/Download-Affinity%20(.js)-1B72BE"></a>
+  <a href="https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Affinity.js"><img alt="Download for Affinity" src="https://img.shields.io/badge/Download-Affinity%20(.js)-1B72BE"></a>
   <img alt="Languages" src="https://img.shields.io/badge/interface-FR%20%7C%20EN-4c9a6a">
   <img alt="Status" src="https://img.shields.io/badge/status-beta-orange">
 </p>
