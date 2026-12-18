@@ -16,11 +16,12 @@
 </p>
 
 <p align="center">
-  <img alt="Illustrator" src="https://img.shields.io/badge/Adobe%20Illustrator-.jsx-FF9A00?logo=adobeillustrator&logoColor=white">
-  <img alt="Affinity" src="https://img.shields.io/badge/Affinity-.js-1B72BE">
+  <a href="https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato-Illustrator.jsx"><img alt="Download for Illustrator" src="https://img.shields.io/badge/Download-Adobe%20Illustrator%20(.jsx)-FF9A00?logo=adobeillustrator&logoColor=white"></a>
+  <a href="https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_Affinity.js"><img alt="Download for Affinity" src="https://img.shields.io/badge/Download-Affinity%20(.js)-1B72BE"></a>
   <img alt="Languages" src="https://img.shields.io/badge/interface-FR%20%7C%20EN-4c9a6a">
   <img alt="Status" src="https://img.shields.io/badge/status-beta-orange">
 </p>
+
 
 <p align="center">
   <img src="docs/images/hero_before_after.png" alt="Before and after: rim, base, complete profile and body sherd, from the hand-drawn outline (1:1) to the finished CAD drawing (1/4)" width="860">
