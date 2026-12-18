@@ -16,11 +16,12 @@
 </p>
 
 <p align="center">
-  <img alt="Illustrator" src="https://img.shields.io/badge/Adobe%20Illustrator-.jsx-FF9A00?logo=adobeillustrator&logoColor=white">
-  <img alt="Affinity" src="https://img.shields.io/badge/Affinity-.js-1B72BE">
+  <a href="https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato.jsx"><img alt="Télécharger pour Illustrator" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Adobe%20Illustrator%20(.jsx)-FF9A00?logo=adobeillustrator&logoColor=white"></a>
+  <a href="https://github.com/ThomasGagnaire/Vectomato/releases/latest/download/Vectomato_Affinity.js"><img alt="Télécharger pour Affinity" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Affinity%20(.js)-1B72BE"></a>
   <img alt="Langues" src="https://img.shields.io/badge/interface-FR%20%7C%20EN-4c9a6a">
   <img alt="Statut" src="https://img.shields.io/badge/statut-b%C3%AAta-orange">
 </p>
+
 
 <p align="center">
   <img src="docs/images/hero_before_after.png" alt="Avant et après : bord, fond, profil complet et panse, du contour dessiné à la main (1:1) au dessin DAO terminé (1/4)" width="860">
