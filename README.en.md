@@ -83,8 +83,6 @@ Affinity cannot read a selected anchor point, so the diameter start uses a **mar
   <img src="docs/images/il_extras_en.png" alt="The Extras tab: black section and elevation" width="420">
 </p>
 
-> **Try it now:** the [`examples/`](examples) folder holds five ready-to-use sherds (SVG, open path, 1:1). Open one in Illustrator (it opens at true size: 1 unit = 1 pt) or in Affinity (check that the imported path keeps its true size), select the path, run Vectomato. Suggested diameters: rim **14 cm**, base **12 cm**, complete bowl **16 cm**, complete jar **16 cm**, body sherd **9 cm**.
-
 ## The four modes
 
 | Sherd | What you draw (1:1) | Automatic diameter start | What the script builds |
