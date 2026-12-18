@@ -83,8 +83,6 @@ Affinity ne sait pas lire un point d'ancrage sélectionné : le départ du diam�
   <img src="docs/images/il_extras_fr.png" alt="L'onglet Compléments : section noire et élévation" width="420">
 </p>
 
-> **Essayez tout de suite :** le dossier [`examples/`](examples) contient cinq tessons prêts à l'emploi (SVG, tracé ouvert, 1:1). Ouvrez-en un dans Illustrator (il s'ouvre à la taille réelle : 1 unité = 1 pt) ou dans Affinity (vérifiez que le tracé importé garde sa taille réelle), sélectionnez le tracé, lancez Vectomato. Diamètres conseillés : bord **14 cm**, fond **12 cm**, bol complet **16 cm**, jarre complète **16 cm**, panse **9 cm**.
-
 ## Les quatre modes
 
 | Tesson | Ce que vous dessinez (1:1) | Départ automatique du diamètre | Ce que le script construit |
